@@ -25,5 +25,4 @@
 - 🚧 Construction Safety Violation Detection (YOLO)
 
 ## 📫 Connect with Me
-- LinkedIn: https://linkedin.com/in/your-link
-- Email: your@email.com
+- LinkedIn: http://www.linkedin.com/in/arif-almishrafi-45612b2a7
