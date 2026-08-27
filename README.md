@@ -45,7 +45,7 @@ I am currently strengthening my software engineering foundation through the Holb
 
 ## Featured Projects
 
-### [Construction Safety Monitoring System](https://github.com/moathking000000009/Final-projct.ANT)
+### [Construction Safety Monitoring System](https://github.com/arif-almusharafi/construction-safety-monitoring-yolov8)
 
 AI-powered construction-site monitoring using YOLOv8. The system supports live-camera detection, PPE-violation alerts, evidence storage, analytics, and an interactive dashboard.
 
