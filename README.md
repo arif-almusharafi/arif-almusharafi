@@ -1,20 +1,17 @@
 # Hi, I'm Arif Al-Musharafi 👋
 
-### Artificial Intelligence | Machine Learning | Computer Vision | Data Analytics | Software Development
+Entry-level AI Engineer in Riyadh. I build complete AI apps: I train or connect the model, then build the API, database, and dashboard around it.
 
-I am an Artificial Intelligence graduate from the University of Ha'il with hands-on experience building AI, data, and software solutions. I enjoy turning real-world problems into practical systems—from computer vision models and data analysis to APIs, databases, and interactive dashboards.
+AI graduate from the University of Ha'il (first AI class, 2026), now in the Holberton School software engineering program at Tuwaiq Academy.
 
-I am currently strengthening my software engineering foundation through the Holberton School Foundation Program and expanding my skills in modern AI engineering.
+## Projects
 
-## About Me
-
-- 🎓 Bachelor's degree in Artificial Intelligence
-- 🤖 Interested in AI engineering, machine learning, computer vision, and data science
-- 🐍 Strongest in Python, with experience in C, C#, JavaScript, and SQL
-- 🦺 Built a construction safety monitoring system using YOLOv8
-- 📊 Experienced in data cleaning, predictive modeling, and interactive dashboards
-- 💻 Developing stronger foundations in algorithms, data structures, backend, and full-stack development
-- 📍 Based in Saudi Arabia and seeking opportunities in Riyadh
+| Project | What it does | Stack |
+|---|---|---|
+| [AI Dev Studio](https://github.com/arif-almusharafi/ai-dev-studio) | A team of AI agents in Claude Code that plans, builds, and tests software, with a live dashboard | Claude Code, Python, FastAPI, React, SQLite |
+| [Construction Safety Monitoring](https://github.com/arif-almusharafi/construction-safety-monitoring-yolov8) | Real-time detection of helmets, vests, and masks (graduation project, team) | Python, YOLOv8, OpenCV, Streamlit, SQLite |
+| [Airbnb Price Prediction](https://github.com/arif-almusharafi/airbnb-price-analysis-and-prediction) | Compares 5 regression models on 48,895 NYC listings, with a live price predictor | Python, pandas, scikit-learn |
+| [Superstore Sales Analysis](https://github.com/arif-almusharafi/superstore-sales-analysis) | Sales, profit, and discount analysis by region, product, and month | Python, pandas, Matplotlib |
 
 ## Tech Stack
 
@@ -37,40 +34,20 @@ I am currently strengthening my software engineering foundation through the Holb
 
 **Development & Tools**
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-## Featured Projects
+## Learning Now
 
-### [Construction Safety Monitoring System](https://github.com/arif-almusharafi/construction-safety-monitoring-yolov8)
+RAG, LangChain, and building LLM apps.
 
-AI-powered construction-site monitoring using YOLOv8. The system supports live-camera detection, PPE-violation alerts, evidence storage, analytics, and an interactive dashboard.
-
-**Python · YOLOv8 · Streamlit · OpenCV · SQLite · Plotly**
-
-### [Airbnb Price Analysis & Prediction](https://github.com/arif-almusharafi/airbnb-price-analysis-and-prediction)
-
-An end-to-end data science project exploring New York City Airbnb listings and comparing regression models for price prediction.
-
-**Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-learn**
-
-### [Superstore Sales Analysis](https://github.com/arif-almusharafi/superstore-sales-analysis)
-
-Exploratory analysis of retail sales, profit, discounts, products, regions, customer segments, and monthly performance.
-
-**Python · Pandas · Matplotlib · Seaborn · Jupyter Notebook**
-
-## Currently Learning
-
-- Retrieval-Augmented Generation (RAG)
-- LangChain and LLM application development
-- Data structures and algorithms
-- Backend and full-stack development
-
-## Connect With Me
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arif%20Al--Musharafi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-almishrafi-45612b2a7)
 [![GitHub](https://img.shields.io/badge/GitHub-arif--almusharafi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arif-almusharafi)
