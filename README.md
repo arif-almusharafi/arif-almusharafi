@@ -21,5 +21,11 @@ RAG, LangChain, and building LLM apps.
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arif%20Al--mishrafi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-almishrafi-45612b2a7)
-[![GitHub](https://img.shields.io/badge/GitHub-arif--almusharafi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arif-almusharafi)
+<p align="left">
+  <a href="https://www.linkedin.com/in/arif-almishrafi-45612b2a7"><img src="https://img.shields.io/badge/LinkedIn-Arif%20Al--mishrafi-6E4A8E?style=for-the-badge&logo=linkedin&logoColor=F2A97E&labelColor=0D0D12" alt="LinkedIn" /></a>
+  <a href="https://github.com/arif-almusharafi"><img src="https://img.shields.io/badge/GitHub-arif--almusharafi-6E4A8E?style=for-the-badge&logo=github&logoColor=F2A97E&labelColor=0D0D12" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E4A8E,100:0D0D12&height=100&section=footer" alt="" />
+</p>
