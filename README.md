@@ -1,4 +1,4 @@
-# Hi, I'm Arif Al-Musharafi 👋
+# Hi, I'm Arif Al-mishrafi 👋
 
 Entry-level AI Engineer in Riyadh. I build complete AI apps: I train or connect the model, then build the API, database, and dashboard around it.
 
